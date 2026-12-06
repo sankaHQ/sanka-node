@@ -72,6 +72,11 @@
       "source": "./src/migrate.ts",
       "types": "./esm/migrate.d.ts",
       "default": "./esm/migrate.js"
+    },
+    "./partner": {
+      "source": "./src/partner.ts",
+      "types": "./esm/partner.d.ts",
+      "default": "./esm/partner.js"
     }
   },
   "sideEffects": false,

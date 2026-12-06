@@ -248,6 +248,10 @@ async function main() {
     path.join(repoDir, "handwritten/migrate.ts"),
     path.join(repoDir, "src/migrate.ts"),
   );
+  await fs.copyFile(
+    path.join(repoDir, "handwritten/partner.ts"),
+    path.join(repoDir, "src/partner.ts"),
+  );
   await fs.writeFile(path.join(repoDir, "src/index.ts"), entrypoint);
 
   const files = [
