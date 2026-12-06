@@ -5,12 +5,12 @@ management:
   docVersion: 0.1.0
   speakeasyVersion: 1.796.4
   generationVersion: 2.935.1
-  releaseVersion: 0.1.14
-  configChecksum: c158afbab4d16e596148e4bcfa2c9b69
+  releaseVersion: 0.1.15
+  configChecksum: dca666ece444a8e5186a229ad95c4e7c
 persistentEdits:
-  generation_id: 4dfc4cfe-e0bf-474f-9fe9-17989e139f73
-  pristine_commit_hash: a21697231e0fbd89f874ed1bcbb0649fdb04792d
-  pristine_tree_hash: 66cbe9d2219a1b032ae122d57b3a7e1e25cacbf3
+  generation_id: 3e77fcf4-9502-4727-91ea-04aecf277482
+  pristine_commit_hash: 7b2591d10a9c03ef1b773597c2c76f30826c6a05
+  pristine_tree_hash: 485c6331a2a6c1604f88ed5f93626df64215e515
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -6711,12 +6711,12 @@ trackedFiles:
     pristine_git_object: 34efdc6d65c813c9148748b11cdaed7c8e77715a
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:340e2d0ddb0b557a2aabe0dcc526f35580352ae0
-    pristine_git_object: 22f61706d746c04a9e22f4b4c04f31cbd2e37ca0
+    last_write_checksum: sha1:26ad5a050735956a2bc858e7f3ceb5607bad27e4
+    pristine_git_object: ee800142d13b7d7f0d37e16114486e6b878f6a16
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:80ffb31a1f5bfd9678ff06cdf12c1749c97ceae3
-    pristine_git_object: 789f9baad8a71b80b8885952ea7ffc494bd794da
+    last_write_checksum: sha1:103abb6cf0ff50113b13ec71cfead8685b7e4ffa
+    pristine_git_object: 1841028184271955522b7115ee5582ea72d67181
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:34efef7138a379cbd77b0a55255e8478b8bc54f9
@@ -8263,8 +8263,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:c11b7514fb4fead60d0ae773c38fab280d85e4db
-    pristine_git_object: 9c8b586926ddea1aa3978d8d35fd443d841e3d9d
+    last_write_checksum: sha1:516f33fccc7de3355cbb81fb028bfff12d6c53f7
+    pristine_git_object: 4fcfb4bb7522970857b8e1fa98f6aae8f45d3da1
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:4481b2a380f8a16856ef92c66fb370299f56d135

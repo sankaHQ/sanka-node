@@ -516,7 +516,7 @@ ${whoamiExample}
 
 await main();
 
-// Preserve the hand-written local migration adapter across regeneration.
+// Preserve hand-written local migration and partner SDK adapters across regeneration.
 const packagePath = path.join(repoDir, "package.json");
 const packageJson = JSON.parse(await fs.readFile(packagePath, "utf8"));
 packageJson.exports["./migrate"] = {
@@ -524,6 +524,16 @@ packageJson.exports["./migrate"] = {
   types: "./esm/migrate.d.ts",
   default: "./esm/migrate.js",
 };
+packageJson.exports["./partner"] = {
+  source: "./src/partner.ts",
+  types: "./esm/partner.d.ts",
+  default: "./esm/partner.js",
+};
 packageJson.scripts.test = "npm run build && node --test tests/*.test.mjs";
 packageJson.devDependencies["@types/node"] = "^24.13.3";
 await fs.writeFile(packagePath, JSON.stringify(packageJson, null, 2) + "\n");
+
+const jsrPath = path.join(repoDir, "jsr.json");
+const jsrJson = JSON.parse(await fs.readFile(jsrPath, "utf8"));
+jsrJson.exports["./partner"] = "./src/partner.ts";
+await fs.writeFile(jsrPath, JSON.stringify(jsrJson, null, 2) + "\n");
